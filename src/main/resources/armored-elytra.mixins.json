@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dorkix.armored.elytra.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AnvilMenuMixin",
+    "GrindStoneMixin",
+    "GrindstoneInputAccessor",
+    "GrindstoneResultMixin",
+    "ItemEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

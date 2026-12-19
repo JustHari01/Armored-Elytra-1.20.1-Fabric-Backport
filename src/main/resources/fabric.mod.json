@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "armored_elytra",
+  "version": "${version}",
+  "name": "Armored Elytra (UNOFFICIAL)",
+  "description": "Combine an elytra and a chestplate at an anvil.",
+  "authors": [
+    "Dorkix",
+    "JustHari01"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/elytra-armor",
+    "sources": "https://github.com/JustHari01/Armored-Elytra-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/Armored-Elytra-1.20.1-Fabric-Backport/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/armored_elytra/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dorkix.armored.elytra.ArmoredElytra"
+    ],
+    "client": [
+      "dorkix.armored.elytra.ArmoredElytraClient"
+    ]
+  },
+  "mixins": [
+    "armored-elytra.mixins.json",
+    {
+      "config": "armored-elytra.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
